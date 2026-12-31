@@ -13,3 +13,13 @@ Desktop.ini
 __pycache__/
 *.pyc
 .venv/
+
+# 강의자료 원본은 비공개 저장소에 보관
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.hwp
+*.hwpx
+*.zip
