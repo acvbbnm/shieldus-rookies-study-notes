@@ -1,0 +1,15 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 임시 파일
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
