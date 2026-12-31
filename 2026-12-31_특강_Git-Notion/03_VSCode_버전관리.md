@@ -26,14 +26,10 @@ VS Code의 소스 제어 화면은 Git 명령을 버튼으로 바꿔 놓은 것�
 
 **Merge Editor.** 충돌 파일을 열고 Resolve in Merge Editor를 누르면 들어오는 내용(Incoming), 현재 내용(Current), 결과(Result)가 나뉘어 보인다. 결과를 확인하고 Complete Merge를 누른 뒤 커밋한다. 버튼이 보이지 않으면 파일 안의 Accept Current / Incoming / Both 링크로 해결해도 된다.
 
-체크박스로 둘 다 받았다고 끝난 것은 아니다. 문법은 맞아도 뜻이 어긋날 수 있으니 결과를 읽고 커밋한다.
-
 ## 확장
 
 - Git Graph(mhutchie): 브랜치와 병합을 그래프로 보여 준다. `git log --graph --all`의 화면판이다.
 - GitHub Pull Requests(GitHub): PR 생성과 리뷰를 편집기 안에서 한다.
-
-확장은 편집기 권한으로 실행되므로 이름이 비슷한 것을 고르지 않도록 게시자를 확인하고 설치한다.
 
 ## 터미널이 나은 때
 
@@ -45,8 +41,3 @@ VS Code의 소스 제어 화면은 Git 명령을 버튼으로 바꿔 놓은 것�
 
 - `↺`는 커밋하지 않은 수정을 버린다. `+`와 가까이 있어 잘못 누르기 쉽다.
 - Sync Changes는 받기와 올리기를 한 번에 한다. 올릴 커밋을 먼저 확인한다.
-
-## 스스로 답해 보기
-
-1. Sync Changes를 누르면 어떤 명령이 어떤 순서로 실행되나?
-2. 한 파일의 두 수정을 커밋 두 개로 나누는 방법은?
