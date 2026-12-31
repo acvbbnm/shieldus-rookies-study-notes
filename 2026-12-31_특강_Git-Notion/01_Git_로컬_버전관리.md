@@ -48,6 +48,18 @@ git merge feature/<이름>              # 합쳐질 쪽(main)에 서서 실행
 
 커밋 메시지 앞에는 성격을 붙인다. `feat`(기능), `fix`(버그), `docs`(문서), `chore`(설정)가 기본이다.
 
+## 실습: coffee-shop 저장소
+
+### 브랜치 이름을 main으로 바꾸고 파일 스테이징하기
+
+![브랜치 이름을 main으로 바꾸고 readme.md를 스테이징한 터미널 화면](images/01_브랜치이름_스테이징.png)
+
+1. `git branch -M main`: 현재 브랜치 이름을 `master`에서 `main`으로 바꿨다. 프롬프트 끝의 표시도 `(main)`으로 바뀐다.
+2. `git config --global init.defaultBranch main`: 앞으로 만드는 저장소는 `main`으로 시작하게 했다.
+3. `code .`: 현재 폴더를 VS Code로 여는 명령을 실행했다.
+4. `git status`: `readme.md`가 빨간색 Untracked로 나온다. 아직 Git이 추적하지 않는 상태다.
+5. `git add readme.md` 후 다시 `git status`: 초록색 `new file`로 바뀌었다. 다음 커밋에 들어갈 준비가 된 상태이고, 커밋은 아직 하지 않았다.
+
 ## 병합과 충돌
 
 - Fast-forward: 분기한 뒤 `main`에 새 커밋이 없으면 포인터만 앞으로 옮긴다.
