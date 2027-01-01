@@ -55,3 +55,22 @@ git push -u origin main     # -u: 다음부터 git push만 쳐도 됨
 
 - `rejected (fetch first)`: 원격에 내가 받지 않은 커밋이 있다. `git pull`로 합친 뒤 다시 push한다.
 - `403 Permission denied`: 초대를 수락했는지 먼저 보고, 그다음 다른 계정으로 로그인되어 있지 않은지 본다. Windows는 자격 증명 관리자의 `git:https://github.com` 항목이나 `gh auth status`로 확인한다.
+
+## 실습: coffee-shop 저장소
+
+### 원격 저장소를 연결하고 첫 push 하기
+
+![원격 저장소를 연결하고 main을 push한 터미널 화면](images/02_첫push.png)
+
+1. `git remote add origin <주소>`: GitHub 저장소를 `origin`이라는 이름으로 연결했다.
+2. `git branch -M main`: 브랜치 이름을 `main`으로 맞췄다.
+3. `git push -u origin main`: 로컬 커밋을 올렸다. `[new branch] main -> main`은 원격에 `main`이 새로 생겼다는 뜻이다.
+4. 마지막 줄의 `set up to track 'origin/main'`은 `-u`의 결과다. 다음부터는 `git push`만 쳐도 된다.
+
+### 팀 저장소 clone 하기
+
+![팀 저장소를 clone하고 파일을 확인한 터미널 화면](images/02_clone.png)
+
+1. `team_proj` 폴더로 들어가 `git clone <주소>`를 실행했다. 저장소 이름과 같은 `coffee-shop` 폴더가 생긴다.
+2. `cd coffee-shop/`: 저장소 안으로 들어가면 프롬프트에 `(main)`이 붙는다.
+3. `ls -al`: 숨김 폴더 `.git`이 보인다. 파일뿐 아니라 이력도 함께 받았다.

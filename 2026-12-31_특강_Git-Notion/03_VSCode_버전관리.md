@@ -41,3 +41,27 @@ VS Code의 소스 제어 화면은 Git 명령을 버튼으로 바꿔 놓은 것�
 
 - `↺`는 커밋하지 않은 수정을 버린다. `+`와 가까이 있어 잘못 누르기 쉽다.
 - Sync Changes는 받기와 올리기를 한 번에 한다. 올릴 커밋을 먼저 확인한다.
+
+## 실습: coffee-shop 저장소
+
+### 스테이징하고 커밋하기
+
+![coffee-menu.md를 스테이징하고 커밋 메시지를 입력한 소스 제어 화면](images/03_스테이징_커밋메시지.png)
+
+`coffee-menu.md`가 Staged Changes에 `A`(새로 추가)로 올라가 있다. 메시지를 적고 Commit을 누르면 `git commit -m`과 같다.
+
+![커밋한 뒤 그래프에 새 커밋이 보이는 소스 제어 화면](images/03_커밋후_그래프.png)
+
+커밋하면 변경 목록이 비고, 아래 Graph에 새 커밋이 쌓이며 `main` 표시가 그 커밋으로 옮겨 간다. 아직 원격에 올리지 않은 브랜치라 버튼이 Publish Branch로 바뀌었다.
+
+### 충돌 해결하기
+
+![coffee-menu.md의 충돌 표시를 편집기에서 연 화면](images/03_충돌_편집기.png)
+
+1. 충돌한 파일은 Merge Changes에 `!`로 표시된다.
+2. 초록색은 현재 브랜치(`main`)의 카페라떼, 파란색은 들어오는 브랜치(`feature/coffee-menu`)의 아메리카노다.
+3. 위쪽 링크로 Current, Incoming, Both 중에서 고르거나 오른쪽 아래 Resolve in Merge Editor를 누른다.
+
+![충돌을 해결하고 병합 커밋까지 만든 화면](images/03_충돌해결_그래프.png)
+
+두 메뉴를 모두 남기고 마커를 지운 뒤 커밋했다. Graph에서 갈라졌던 선이 `Merge branch 'feature/coffee-menu'` 커밋에서 다시 만난다.
